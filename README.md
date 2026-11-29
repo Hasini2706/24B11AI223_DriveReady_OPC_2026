@@ -21,8 +21,12 @@ Repository for the **DriveReady OPC 2026 — Agentic AI** track, featuring hands
 ├── Day-4/
 │   ├── task.py
 │   └── README.md
-└── Day-5/
+├── Day-5/
+│   ├── task.py
+│   └── README.md
+└── Day-6/
     ├── task.py
+    ├── workflow_graph.png
     └── README.md
 ```
 
@@ -37,6 +41,7 @@ Repository for the **DriveReady OPC 2026 — Agentic AI** track, featuring hands
 | **Day 3** | **LCEL, Evaluation Harness & Travel Agent** | • Google GenAI (`ChatGoogleGenerativeAI` with `gemini-3.8-flash`)<br>• CityExpress Bus Travels assistant (bus availability, distance, fares & seat booking)<br>• Modern LCEL (`prompt \| llm \| parser`) & memory via `MessagesPlaceholder("history")`<br>• Automated regression test suite (`run_tests` with assertion CSV)<br>• Agent foundations with `create_agent` | [Day-3 README](Day-3/README.md) |
 | **Day 4** | **Autonomous Agent & Google Sheets Tools** | • `ChatGroq` (`openai/gpt-oss-20b`) autonomous agent (`TravelMate`)<br>• Custom tool calling (`search_buses`, `log_booking`)<br>• Pydantic schema validation (`Booking`)<br>• Live external database integration with Google Sheets via `gspread`<br>• Explicit confirmation guardrails & inventory state tracking | [Day-4 README](Day-4/README.md) |
 | **Day 5** | **RAG Agent, ChromaDB & Threaded Memory** | • Semantic vector store using ChromaDB with `all-MiniLM-L6-v2` embeddings<br>• RAG tool `search_travelmate_faq` for grounded business knowledge<br>• Multi-session user memory via `langgraph.checkpoint.memory.InMemorySaver`<br>• Refusal guardrails on out-of-scope queries (hallucination defense)<br>• Automated 14-test retrieval and refusal QA evaluation suite | [Day-5 README](Day-5/README.md) |
+| **Day 6** | **LangGraph Orchestration & Multi-Agent Routing** | • Hierarchical multi-agent StateGraph workflow<br>• Pydantic intent classification (`search`, `book`, `other`)<br>• Specialized sub-agents (`search_agent`, `booking_agent`, `other_node`)<br>• Conditional branch routing & node state transitions<br>• Graph streaming execution (`graph.stream`) & evaluation | [Day-6 README](Day-6/README.md) |
 
 ---
 
@@ -90,6 +95,10 @@ Set up your environment variables for Groq and Google GenAI:
 - **Day 5**:
   ```bash
   python Day-5/task.py
+  ```
+- **Day 6**:
+  ```bash
+  python Day-6/task.py
   ```
 
 ---

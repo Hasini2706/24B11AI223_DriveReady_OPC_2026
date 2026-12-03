@@ -36,7 +36,15 @@ Repository for the **DriveReady OPC 2026 — Agentic AI** track, featuring hands
 │   │   ├── requirements.txt
 │   │   └── tests/
 │   └── README.md
-└── Day-8/
+├── Day-8/
+│   ├── TravelMate/
+│   │   ├── main.py
+│   │   ├── team.py
+│   │   ├── agents.py
+│   │   ├── tools.py
+│   │   └── requirements.txt
+│   └── README.md
+└── Day-9/
     ├── TravelMate/
     │   ├── main.py
     │   ├── team.py
@@ -60,6 +68,7 @@ Repository for the **DriveReady OPC 2026 — Agentic AI** track, featuring hands
 | **Day 6** | **LangGraph Orchestration & Multi-Agent Routing** | • Hierarchical multi-agent StateGraph workflow<br>• Pydantic intent classification (`search`, `book`, `other`)<br>• Specialized sub-agents (`search_agent`, `booking_agent`, `other_node`)<br>• Conditional branch routing & node state transitions<br>• Graph streaming execution (`graph.stream`) & evaluation | [Day-6 README](Day-6/README.md) |
 | **Day 7** | **Human-in-the-Loop (HITL) Workflows** | • LangGraph human authorization via `interrupt()` & `Command(resume)`<br>• Structured booking extraction with `qwen/qwen3.8-27b`<br>• Interactive CLI runtime for agent review & approval<br>• Conditional persistence to CSV (`data/bookings.csv`) or decline<br>• Unit test suite for package pricing & storage logic | [Day-7 README](Day-7/README.md) |
 | **Day 8** | **Supervisor Multi-Agent Team** | • Hub-and-spoke LangGraph supervisor routing (`TravelMateState`)<br>• Structured `Decision` routing to `search`, `booking`, and `support` agents<br>• Code-level loop prevention via `done` state tracking & `recursion_limit`<br>• Confirmation-gated CSV booking persistence (`log_booking`)<br>• Interactive CLI with file/console execution logging (`team.log`) | [Day-8 README](Day-8/README.md) |
+| **Day 9** | **Full TravelMate System (Telegram + HITL + Sheets + Gmail)** | • End-to-end async **Telegram Bot** (`python-telegram-bot`) powered by `openai/gpt-oss-20b`<br>• Multi-turn `InMemorySaver` state + LangGraph `interrupt()` / `Command(resume)`<br>• Owner **Approve / Decline** inline buttons with duplicate-click protection<br>• Live **Google Sheets** persistence (`gspread`) & **Gmail SMTP** owner alerts | [Day-9 README](Day-9/README.md) |
 
 ---
 
@@ -126,6 +135,11 @@ Set up your environment variables for Groq and Google GenAI:
 - **Day 8**:
   ```bash
   cd Day-8/TravelMate
+  python main.py
+  ```
+- **Day 9**:
+  ```bash
+  cd Day-9/TravelMate
   python main.py
   ```
 
